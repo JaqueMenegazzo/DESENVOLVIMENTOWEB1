@@ -1,36 +1,36 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 	<head>
-		<meta charset="UTF -8">
+		<meta charset="UTF-8">
 		<meta name="viewport" content = "width=device-width, inital-scale=1.0">
 		<title> Título da Página</title>
 	</head>
 	<body>
 		<header>
-			<h1>Portal do Desenvolvedor</h1>
+			<h1 id="inicio">Portal do Desenvolvedor</h1>
 			<p> Tecnologia, programação e conhecimento para desenvolvedores.</p>
 			<figure>
 				<img src="img/computador.jpg" alt="computador e materiais de estudo" />
 				<figcaption>Conhecimento para transformar ideias em soluções. </figcaption>
 			</figure>
 		</header>
-		<hr />
+	<hr />
 		<nav>
 			<h2>Menu Principal</h2>
 			<ul>
-					<li><a href= " ">Início</a></li>
-					<li><a href= " ">Notícias</a></li>
-					<li><a href= " ">Tutoriais</a></li>
-					<li><a href= " ">Programação</a></li>
-					<li><a href= " ">Banco de Dados</a></li>
-					<li><a href= " ">Cursos</a></li>
-					<li><a href= " ">Contato</a></li>
+					<li><a href= "#inicio">Início</a></li>
+					<li><a href= "#noticias">Notícias</a></li>
+					<li><a href= "#tutoriais">Tutoriais</a></li>
+					<li><a href= "#programacao">Programação</a></li>
+					<li><a href= "#bancodedados">Banco de Dados</a></li>
+					<li><a href= "#cursos">Cursos</a></li>
+					<li><a href= "#contato">Contato</a></li>
 			</ul>
 		</nav>
 		<hr />
 		<main>
 			<section>
-				<h2>Notícias em Destaque</h2>
+				<h2 id="noticias">Notícias em Destaque</h2>
 				<p>Confira as principais notícias do mundo da tecnologia.</p>
 				<article>
 					<figure>
@@ -53,7 +53,7 @@
 					</figure>
 					<h3>Inteligência Artificial transforma o mercado</h3>
 					<h4>Novas ferramentas chegam às empresas</h4>
-					<p>Sistemas baseados em inteligência artificial estão sendo utilizados em diferentes áreas da economia.<p>
+					<p>Sistemas baseados em inteligência artificial estão sendo utilizados em diferentes áreas da economia.</p>
 					<p>A inteligência artificial está transformando a maneira como empresas utilizam dados e tecnologia.</p>
 					<p>Desenvolvedores também precisam compreender como essas tecnologias podem ser utilizadas em seus projetos.</p>
 					<a href= "#" target="_blank" title="Leia mais">Leia mais</a>
@@ -66,27 +66,27 @@
 						<img src="img/img04.jpg" alt="computador desktop" />
 						<figcaption>Novas tecnologias estão mudando o desenvolvimento. </figcaption>
 					</figure>
-						<h3>Novas ferramentas estão mudando o desenvolvimento<h4>
+						<h3>Novas ferramentas estão mudando o desenvolvimento</h3>
 						<h4>Desenvolvedores precisam acompanhar as mudanças</h4>
 						<p>Aprender os fundamentos continua sendo essencial para acompanhar as mudanças.</p>
 						<a href= "#" target="_blank" title="Leia mais">Leia mais</a>
 				</article>
 			</section>
-			<hr/ >
+			<hr />
 			<section>						
-				<h2>Tutoriais</h2>
+				<h2 id="tutoriais">Tutoriais</h2>
 				<p>Aprenda conceitos importantes para sua carreira.<p>
 				<article>
 					<h3>Primeiros passos com HTML</h3>
 					<p>Aprenda a estruturar páginas utilizando HTML5.</p>
 					<a href= "#" target="_blank" title="Leia mais">Acessar tutorial</a>						
 					<h3>Introdução a Banco de Dados</h3>
-					<p>Conheça conceitos fundamentais de bancos de dados relacionais.<p>
+					<p>Conheça conceitos fundamentais de bancos de dados relacionais.</p>
 					<a href= "#" target="_blank" title="Leia mais">Acessar tutorial</a>
 				</article>
 			<hr />
-				</article>
-					<h2>Programação</h2>
+				<article>
+					<h2 id="programacao">Programação</h2>
 					<h3>Linguagens populares</h3>
 					<ul>
 						<li>PHP</li>
@@ -105,7 +105,7 @@
 				</article>
 			<hr />
 			    <article>
-					<h2>Banco de Dados</h2>
+					<h2 id="bancodedados">Banco de Dados</h2>
 					<p>Bancos de dados são fundamentais para armazenar, organizar e consultar informações.</p>
 					<h3>Prinpipais tecnologias</h3>
 					<ul>
@@ -115,6 +115,7 @@
 						<li>Oracle</li>
 					</ul>
 				</article>
+			</section>
 			<hr />
 			<section>
 			<h2>Glossário Técnico</h2>
@@ -133,18 +134,18 @@
 			</section>
 			<hr />
 			<section>
-					<h2>Linha do Tempo da Tecnologia</h3>
+					<h2>Linha do Tempo da Tecnologia</h2>
 			<ol type = "A">
 				<li>1991 - Linux</li>
 				<li>1995 - JavaScript</li>
 				<li>2004 - Facebook</li>
 				<li>2007 - Primeiro iPhone</li>
-				<li>2022 - Popularização da IA Generativa
+				<li>2022 - Popularização da IA Generativa</li>
 			</ol>
 			</section>
-			<hr />
-			<h2>Ranking de Tecnologias</h2>
-			<p>Tecnologias que estão entre as mais utilizadas atualemente.</p>
+				<hr />
+				<h2>Ranking de Tecnologias</h2>
+				<p>Tecnologias que estão entre as mais utilizadas atualemente.</p>
 			<ol type = "A" start = "10">
 				<li> PHP</li>
 				<li> JavaScript</li>
@@ -164,60 +165,61 @@
 			<hr />
 			<section>
 			<h2>Código da Semana</h2>
-			<p>Um exemplo simples de programação em linguagem C:<p>
+			<p>Um exemplo simples de programação em linguagem C:</p>
 			<pre>
-#include <sdio.h>
-int main()
-	{
-		print(Olá, desenvolvedor1");
-		return 0;
-	}
+				#include &lt; stdio.h &gt;
+				int main()
+					{
+						print(Olá, desenvolvedor1");
+						return 0;
+					}
 			</pre>
-		<h2>Cursos Recomendados</h2>
-		<ol type = "1">
-			<li>Lógica de Programação</li>
-			<li>Desenvolvimento Web </li>
-			<li>Banco de Dados </li>
-			<li>Engenharia de Software</li>
-		</ol>
-		<hr />
-		<h2>Conteúdo Complementar</h2>
-		<h3>Tecnologias Populares</h3>
-		<ul>
+			<h2 id="cursos">Cursos Recomendados</h2>
+			<ol type = "1">
+				<li>Lógica de Programação</li>
+				<li>Desenvolvimento Web </li>
+				<li>Banco de Dados </li>
+				<li>Engenharia de Software</li>
+			</ol>
+			<hr />
+			<h2>Conteúdo Complementar</h2>
+			<h3>Tecnologias Populares</h3>
+			<ul>
 			<li>HTML</li>
 			<li>CSS</li>
 			<li>JavaScript</li>
 			<li>PHP</li>
 			<li>PostgreSQL</li>
-		</ul>
-		<hr />
-		<h2>Portal do Desenvolvedor</h2>
-		<p>Informação, conhecimento e tecnologia.</p>
-			
-			
-			
-			<section>
-			
-			
-			
+			</ul>
+			<h3>Links Úteis</h3>
+			<ul>
+				<li><a href= "https://developer.mozilla.org/pt-BR/">MDN Web Docs</a></li>
+				<li><a href= "https://www.php.net/">PHP</a></li>
+				<li><a href= "https://www.w3.org/">W3C</a></li>
+				<li><a href= "https://www.postgresql.org/">PostgreSQL</a></li>
+			</ul>
 			</section>
-			
-			
-			
-			
-					
-				</ul>
-				
-						
-			
-					
-					
-					
-			
+			<hr />
 		</main>
-		<aside>
-		</aside>
 		<footer>
-		</footer>
+			<h2>Portal do Desenvolvedor</h2>
+			<p>Informação, conhecimento e tecnologia.</p>
+			<h3>Links rápidos</h3>
+			<ul>
+				<li><a href= "#inicio">Início</a></li>
+				<li><a href= "#noticias">Notícias</a></li>
+				<li><a href= "#tutoriais">Tutoriais</a></li>
+				<li><a href= "#cursos">Cursos</a></li>
+			</ul>
+			<h3 id="contato">Contato</h3>
+			<address>
+				<em>E-mail: <a href="mailto:menegazzojaqueline@gmail.com">contato@portaldesenvolvedor.com.br</a></em><br />
+				<em>Telefone:<a href="tel:46991052389"> (46) 99999-9999</a></em><br />
+				<em>Rua da Tecnologia, 100</em><br />
+				<em>Pato Branco-PR</em><br />
+				<em>Brasil</em><br />
+				&copy; 2026 Portal do Desenvolvedor. Todos os direitos reservados.
+			</address>
+		</footer>	
 	</body>
 </html>
